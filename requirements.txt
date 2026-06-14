@@ -1,0 +1,9 @@
+# Pinned to the version verified to contain the knowledgebases (Foundry IQ) API.
+# Install with the --pre flag (see README): pip install --pre -r requirements.txt
+azure-search-documents==12.1.0b1
+azure-identity>=1.19
+openai>=1.55
+pypdf>=5.1
+python-dotenv>=1.0
+requests>=2.32
+streamlit>=1.40
